@@ -1,0 +1,11 @@
+langchain>=0.3
+langsmith>=0.1
+langchain-community>=0.3
+langchain-cerebras>=0.6
+langchain-huggingface>=0.1
+langgraph>=0.2
+pinecone>=5
+sentence-transformers>=3
+streamlit>=1.38
+python-dotenv>=1
+tqdm>=4
